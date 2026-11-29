@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-11-29 — Refresh the paired Speak Plainly package
+
+- Keep all Bioinformatics Collaboration v0.2.0 skill files unchanged.
+- Pair it with Speak Plainly's restored 2026-11-09 instructions plus the already-approved research connection.
+- Point the current bilingual installation links to this package. Earlier tagged packages retain their published contents.
+
 ## v0.2.0 — 2026-11-29
 
 - Present the collaboration method through a redesigned bilingual introduction, research example, and paired getting-started guide.

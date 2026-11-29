@@ -1,4 +1,8 @@
-# Evaluation · 实测记录
+# Evaluation
+
+## 2026-11-29: Refresh the paired Speak Plainly package
+
+Bioinformatics Collaboration v0.2.0 skill files are unchanged. The current paired package uses Speak Plainly's 2026-11-09 core plus the approved research connection, retaining both licenses. The package contents and current installation links were checked. No new behavior trial was run; the records below describe the versions used at the time.
 
 ## 2026-11-29：触发与独立首稿
 

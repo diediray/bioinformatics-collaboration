@@ -52,9 +52,9 @@ The two skills work on the same question and deliverable. Already-read instructi
 
 ### Install both together
 
-**[Download the paired skill package](downloads/bioinformatics-collaboration-with-speak-plainly-v0.2.0.zip)** · [Latest release](https://github.com/diediray/bioinformatics-collaboration/releases/latest)
+**[Download the paired skill package](downloads/bioinformatics-collaboration-with-speak-plainly-nov9.zip)** · [Release history](https://github.com/diediray/bioinformatics-collaboration/releases)
 
-Extract the package and copy its two skill folders, `bioinformatics-collaboration` and `useful-judgment`, into the skills directory already used by your host. Keep the existing installation location when updating. The package includes Bioinformatics Collaboration **v0.2.0**, Speak Plainly **v1.2.1**, and each project's license.
+Extract the package and copy its two skill folders, `bioinformatics-collaboration` and `useful-judgment`, into the skills directory already used by your host. Keep the existing installation location when updating. The current package includes Bioinformatics Collaboration **v0.2.0 (unchanged)**, Speak Plainly's **2026-11-09 core with the approved research connection**, and each project's license. Earlier tagged packages retain their original contents.
 
 You can also give Codex this request:
 
@@ -64,7 +64,7 @@ Use $skill-installer to install both skills. Update existing installations in th
 2. https://github.com/diediray/bioinformatics-collaboration/tree/main/skills/bioinformatics-collaboration
 ```
 
-Already have Speak Plainly v1.2.1 or newer? [Download Bioinformatics Collaboration on its own](downloads/bioinformatics-collaboration-v0.2.0.zip).
+Already have the current Speak Plainly with its research connection? [Download Bioinformatics Collaboration on its own](downloads/bioinformatics-collaboration-v0.2.0.zip).
 
 ### Start with your research question
 

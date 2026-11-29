@@ -52,9 +52,9 @@
 
 ### 两份一起安装
 
-**[下载双技能安装包](downloads/bioinformatics-collaboration-with-speak-plainly-v0.2.0.zip)** · [查看最新发行版](https://github.com/diediray/bioinformatics-collaboration/releases/latest)
+**[下载双技能安装包](downloads/bioinformatics-collaboration-with-speak-plainly-nov9.zip)** · [查看历史发行记录](https://github.com/diediray/bioinformatics-collaboration/releases)
 
-解压后，将 `bioinformatics-collaboration` 和 `useful-judgment` 两个文件夹放进宿主正在使用的 skills 目录；更新时沿用原来的安装位置。配套包包含生信协作 **v0.2.0**、说人话 **v1.2.1**，以及各自的许可。
+解压后，将 `bioinformatics-collaboration` 和 `useful-judgment` 两个文件夹放进宿主正在使用的 skills 目录；更新时沿用原来的安装位置。当前配套包包含生信协作 **v0.2.0（内容不变）**、说人话 **11月9日主体＋已批准的生信联用入口**，以及各自的许可。历史发行包中的旧配套版保留原内容。
 
 也可以直接交给 Codex：
 
@@ -64,7 +64,7 @@
 2. https://github.com/diediray/bioinformatics-collaboration/tree/main/skills/bioinformatics-collaboration
 ```
 
-说人话已更新到 v1.2.1 或以上？也可[只下载生信协作](downloads/bioinformatics-collaboration-v0.2.0.zip)。
+已安装当前说人话并保留生信联用入口？也可[只下载生信协作](downloads/bioinformatics-collaboration-v0.2.0.zip)。
 
 ### 从你的研究问题开始
 
