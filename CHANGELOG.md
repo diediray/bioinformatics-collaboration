@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.2.0 — 2026-11-29
+
+- Present the collaboration method through a redesigned bilingual introduction, research example, and paired getting-started guide.
+- Connect both skills from either starting point, preserving their activation descriptions and reusing instructions already read.
+- Offer a paired installation package with Speak Plainly v1.2.1, preserving both licenses and canonical repositories.
+
 ## v0.1.0 — 2026-11-29
 
 First public release of Bioinformatics Collaboration · 生信协作.

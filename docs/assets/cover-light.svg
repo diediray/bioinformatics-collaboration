@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="380" viewBox="0 0 1280 380" role="img" aria-labelledby="title desc">
+<title id="title">Bioinformatics Collaboration</title><desc id="desc">Think together. Move research forward. With Speak Plainly.</desc>
+<rect width="1280" height="380" rx="18" fill="#f4f3ef"/>
+<path d="M62 67H1218" stroke="#ccd5d4"/>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif">
+<text x="64" y="46" fill="#23665c" font-size="15" letter-spacing="2.3" font-weight="600">BIOINFORMATICS COLLABORATION</text>
+<text x="64" y="155" fill="#172a31" font-size="66" font-weight="650" letter-spacing="-2">Think together.</text>
+<text x="64" y="231" fill="#172a31" font-size="66" font-weight="650" letter-spacing="-2">Move research forward.</text>
+<path d="M64 280H1216" stroke="#ccd5d4"/>
+<text x="64" y="326" fill="#59696d" font-size="17">Scientific judgment</text>
+<text x="330" y="326" fill="#59696d" font-size="17">Shared reasoning</text>
+<text x="586" y="326" fill="#59696d" font-size="17">Useful results</text>
+<text x="1216" y="326" text-anchor="end" fill="#23665c" font-size="17" font-weight="600">with Speak Plainly</text>
+</g></svg>
