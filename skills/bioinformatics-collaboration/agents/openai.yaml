@@ -1,0 +1,6 @@
+interface:
+  display_name: "生信协作"
+  short_description: "生物医学相关交流中共同思考、解释证据与执行委托，联动说人话"
+  default_prompt: "使用 $bioinformatics-collaboration 接续当前生物医学话题，结合已有材料共同推敲，并按本轮需要讲解、写作或执行。"
+policy:
+  allow_implicit_invocation: true

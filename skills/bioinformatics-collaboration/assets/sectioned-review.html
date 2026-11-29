@@ -1,0 +1,66 @@
+<div id="bio-sectioned-review">
+  <label class="form-label" for="bio-review-section">查看哪一部分
+    <select class="form-select" id="bio-review-section"></select>
+  </label>
+  <figure id="bio-review-figure" hidden>
+    <img id="bio-review-image" alt="">
+  </figure>
+  <p id="bio-review-guide" hidden></p>
+  <article id="bio-review-body" aria-live="polite"></article>
+  <script type="application/json" id="review-data">{"defaultSection":null,"figure":null,"sections":[]}</script>
+</div>
+<style>
+  #bio-sectioned-review {display:grid;gap:calc(var(--font-size-base)*1);color:var(--foreground)}
+  #bio-sectioned-review figure {margin:0}
+  #bio-sectioned-review img {display:block;width:100%;height:auto}
+  #bio-sectioned-review article {display:grid;gap:calc(var(--font-size-base)*1)}
+  #bio-sectioned-review [hidden] {display:none}
+</style>
+<script>
+(() => {
+  const root=document.getElementById('bio-sectioned-review');
+  const data=JSON.parse(root.querySelector('#review-data').textContent);
+  const select=root.querySelector('#bio-review-section');
+  const frame=root.querySelector('#bio-review-figure');
+  const image=root.querySelector('#bio-review-image');
+  const guide=root.querySelector('#bio-review-guide');
+  const body=root.querySelector('#bio-review-body');
+  for(const section of data.sections){
+    const option=document.createElement('option');
+    option.value=section.id;option.textContent=section.label;select.append(option);
+  }
+  function show(id){
+    const section=data.sections.find(s=>s.id===id)||data.sections[0];
+    if(!section)return;
+    select.value=section.id;
+    const figure=section.figure||data.figure;
+    frame.hidden=!figure;
+    if(figure){image.src=figure.src;image.alt=figure.alt||'';}
+    guide.hidden=!section.guide;guide.textContent=section.guide||'';
+    body.replaceChildren();
+    for(const block of section.blocks||[]){
+      if(block.type==='paragraph'){
+        const p=document.createElement('p');p.textContent=block.text;body.append(p);
+      }else if(block.type==='table'){
+        const table=document.createElement('table');table.className='table';
+        const head=document.createElement('thead'),tr=document.createElement('tr');
+        for(const label of block.headers){const th=document.createElement('th');th.scope='col';th.textContent=label;tr.append(th);}
+        head.append(tr);table.append(head);
+        const rows=document.createElement('tbody');
+        for(const row of block.rows){const tr=document.createElement('tr');for(const value of row){const td=document.createElement('td');td.textContent=String(value);tr.append(td);}rows.append(tr);}
+        table.append(rows);body.append(table);
+      }
+    }
+  }
+  const saved=window.openai?.widgetState?.privateContent?.section;
+  show(saved||data.defaultSection);
+  select.addEventListener('change',()=>{
+    show(select.value);
+    if(window.openai?.setWidgetState)window.openai.setWidgetState({privateContent:{section:select.value}}).catch(()=>{});
+  });
+  window.addEventListener('openai:set_globals',event=>{
+    const id=event.detail?.globals?.widgetState?.privateContent?.section;
+    if(id)show(id);
+  });
+})();
+</script>
